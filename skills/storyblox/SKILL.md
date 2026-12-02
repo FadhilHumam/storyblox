@@ -1,9 +1,9 @@
 ---
-name: annabloxs-story-style
-description: "Use when a creator requests Indonesian Roblox Shorts ideas, a VO script, a storyboard timeline, production requirements, YouTube story titles, or revisions in AnnaBloxs style, including fantasy, isekai, supernatural mystery, and romcom. Also use for short follow-ups such as 'no 2', 'VO dulu', 'buat lainya', and 'list yang belum' within that writing workflow."
+name: storyblox
+description: "Use when a creator requests Indonesian Roblox Shorts ideas, a VO script, a storyboard timeline, production requirements, YouTube story titles, or revisions in Storyblox style, including fantasy, isekai, supernatural mystery, and romcom. Also use for short follow-ups such as 'no 2', 'VO dulu', 'buat lainya', and 'list yang belum' within that writing workflow."
 ---
 
-# AnnaBloxs Story Style
+# Storyblox
 
 Gaya cerita Roblox Shorts Indonesia: premis visual yang cepat dipahami, narasi orang pertama yang natural, aturan fantasi konsisten, dan payoff yang disiapkan. Referensi tetap adalah pilihan serta edit terbaru pengguna; skill ini bukan alasan mengganti cerita atau memperluas pekerjaan.
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "AnnaBloxs Story Style"
-  short_description: "VO, timeline, judul, dan produksi Roblox Shorts"
-  default_prompt: "Gunakan $annabloxs-story-style untuk membuat ide, VO, timeline, judul, atau kebutuhan produksi sesuai gaya AnnaBloxs."

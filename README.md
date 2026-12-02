@@ -1,75 +1,165 @@
-# AnnaBloxs Story Style
+<div align="center">
 
-Skill untuk membuat ide, VO, timeline 9:16, judul YouTube, dan kebutuhan produksi animasi Roblox Shorts berbahasa Indonesia dengan gaya AnnaBloxs.
+# Storyblox
 
-Nama skill: **`annabloxs-story-style`**. Cocok untuk romcom, fantasi, isekai, kemampuan supernatural, dan misteri sesuai permintaan. Ini panduan penulisan, bukan jaminan video viral atau akses ke YouTube/Roblox Studio.
+**Dari ide cerita sampai bahan animasi Roblox Shorts.**
 
-## Yang dipertahankan
+Ide → Voice-over → Timeline 9:16 → Kebutuhan produksi → Judul
 
-- Hook langsung ke kejadian, target pembuka sekitar tiga detik.
-- VO satu narator memakai **gw**, percakapan singkat, tanpa label pembicara.
-- Target default **1.000–1.499 karakter**, dapat diganti pengguna.
-- Timeline, VO, kebutuhan produksi, dan prompt tambahan dipisahkan.
-- Tiga judul saat diminta judul.
-- Pemeriksaan aturan sihir, sebab-akibat, petunjuk twist, dan kontinuitas gerakan/properti.
-- Cast dan edit terbaru pengguna mengalahkan contoh atau snapshot lama.
-- Arahan animasi di Studio, perekaman manual, dan penyesuaian VO mengikuti pipeline proyek yang sebenarnya.
+Fantasi · Isekai · Romcom · Misteri supernatural
 
-## Instalasi
+[Mulai pakai](#mulai-pakai) · [Pasang skill](#pasang-skill) · [Contoh prompt](#contoh-prompt) · [Isi paket](#isi-paket)
 
-Salin folder `skills/annabloxs-story-style` ke folder skill pribadi aplikasi AI yang mendukung `SKILL.md`.
+</div>
 
-Untuk Codex, folder defaultnya `~/.codex/skills/annabloxs-story-style` (di Windows biasanya `%USERPROFILE%\.codex\skills\annabloxs-story-style`). Mulai sesi baru agar skill ditemukan. Jika menggunakan direktori konfigurasi khusus, gunakan folder skill di konfigurasi tersebut.
+---
 
-Untuk aplikasi AI lain, gunakan lokasi skill yang didokumentasikan aplikasi itu. Jangan menganggap semua aplikasi otomatis memakai folder Codex.
+Storyblox adalah skill untuk membantu AI menulis cerita animasi Roblox Shorts berbahasa Indonesia. Gayanya santai, pembukanya langsung menarik, dan alurnya diperiksa supaya sebab-akibat serta twist-nya masuk akal.
 
-## Contoh pemakaian
+Kamu bisa memilih ide, mengecek VO terlebih dahulu, mengeditnya, lalu meminta bahan animasinya. **Tidak perlu langsung membuat semuanya sekaligus.**
 
-```text
-Gunakan $annabloxs-story-style. List ide fantasi romance dengan kemampuan unik.
-```
+## Apa yang bisa dibuat?
 
-```text
-No 2, buat VO dulu. Maksimal 1.499 karakter, romance sedikit, jangan terlalu banyak dialog.
-```
+| Kamu butuh… | Storyblox menyiapkan… |
+|---|---|
+| Ide cerita | Daftar bernomor dengan premis, konflik, dan arah cerita. |
+| Voice-over / VO | Naskah siap dibacakan: satu narator, bahasa natural, dialog pendek. |
+| Timeline | Urutan visual, acting, kamera vertikal, dan cue VO dalam tabel. |
+| Kebutuhan produksi | Karakter, lokasi, properti, wajah, VFX, SFX, dan kontinuitas. |
+| Judul YouTube | Tiga pilihan judul yang sesuai isi cerita. |
+| Arahan animator | Prompt tambahan terpisah sesuai cara produksi yang kamu gunakan. |
 
-```text
-VO ini sudah kuedit. Buat timeline dan kebutuhan produksi, jangan ubah VO atau model karakter yang kupilih.
-```
+## Mulai pakai
+
+Setelah skill terpasang, buka chat baru dan tulis:
 
 ```text
-Buat 3 judul untuk cerita yang baru kita setujui.
+Gunakan $storyblox. Berikan 5 ide fantasi romance dengan kemampuan unik dan plot twist yang masuk akal.
 ```
 
-Jika aplikasi tidak memiliki mekanisme skill, minta AI membaca `SKILL.md` dan referensi yang dirujuk sebelum mengerjakan. Ini pemuatan instruksi manual, bukan instalasi otomatis.
+Lanjutkan sesuai tahap yang kamu mau:
 
-## Struktur
+1. **Pilih ide:** “No 2, buat VO dulu.”
+2. **Periksa naskah:** “Kurangi dialognya, tambah romance sedikit.”
+3. **Siapkan animasi:** “VO ini sudah kuedit. Buat timeline dan kebutuhan.”
+4. **Siapkan upload:** “Buatkan 3 judul.”
+
+Saat kamu meminta **VO dulu**, Storyblox hanya memberikan VO. Saat kamu meminta **buat lainya** setelah menyetujui VO, yang disiapkan adalah timeline dan kebutuhan produksi.
+
+## Gaya penulisannya
+
+- **Langsung ke kejadian.** Target pembuka sekitar tiga detik, tanpa pengantar panjang.
+- **Satu narator memakai “gw”.** Percakapan pendek tanpa label pembicara di naskah siap baca.
+- **Ringkas.** Target awal 1.000–1.499 karakter termasuk spasi; bisa kamu ubah.
+- **Romance lewat tindakan.** Perhatian kecil, kebiasaan, pilihan tokoh, dan respons yang terasa berkembang.
+- **Twist punya petunjuk.** Aturan sihir dan sebab-akibat harus mendukung pengungkapan.
+- **Editmu jadi acuan.** VO yang sudah kamu edit serta pilihan karakter dipertahankan saat membuat bahan berikutnya.
+- **Gerakan normal.** Timeline memberi ruang untuk aksi dan reaksi, bukan memaksa karakter melesat mengikuti VO.
+
+Tema dan gaya tetap mengikuti permintaanmu. Kamu bisa meminta romance ringan, misteri, cerita dominan narasi, atau karakter posesif tanpa menjadikannya aturan untuk semua cerita.
+
+## Pasang skill
+
+### Codex
+
+1. Klik **Code → Download ZIP** pada repo ini, lalu ekstrak.
+2. Salin folder **`skills/storyblox`** ke folder skill Codex:
+
+   ```text
+   ~/.codex/skills/storyblox
+   ```
+
+   Di Windows, lokasi defaultnya:
+
+   ```text
+   C:\Users\<nama-user>\.codex\skills\storyblox
+   ```
+
+3. Pastikan susunannya seperti ini, tanpa folder ganda:
+
+   ```text
+   skills/
+     storyblox/
+       SKILL.md
+       agents/
+       references/
+       scripts/
+   ```
+
+4. Mulai chat baru, lalu panggil **`$storyblox`**.
+
+Jika Codex memakai lokasi konfigurasi khusus, gunakan folder skill di konfigurasi tersebut.
+
+### AI lain
+
+Jika aplikasinya mendukung `SKILL.md`, salin folder `skills/storyblox` ke lokasi skill yang didokumentasikan aplikasi itu.
+
+Kalau tidak memiliki fitur skill, berikan folder ini sebagai konteks dan gunakan instruksi:
 
 ```text
-skills/annabloxs-story-style/
-  SKILL.md
-  agents/openai.yaml
-  references/style-guide.md
-  references/story-logic.md
-  references/story-ledger.md
-  references/studio-handoff.md
-  scripts/check_vo.py
+Baca SKILL.md beserta referensi yang relevan di folder Storyblox. Gunakan panduannya untuk membantu menulis cerita Roblox Shorts. Ikuti permintaan dan edit terbaruku.
 ```
 
-## Pemeriksaan panjang VO
+## Contoh prompt
 
-Simpan hanya teks ucapan sebagai file UTF-8, lalu:
+**Minta VO terlebih dahulu**
 
 ```text
-python skills/annabloxs-story-style/scripts/check_vo.py vo.txt
+Gunakan $storyblox. Buat VO tentang cewek yang bisa melihat sumber kutukan, tetapi kutukan MC ternyata berasal dari sihirnya sendiri. Tambahkan romance sedikit. Maksimal 1.499 karakter, dominan narasi, jangan pakai label pembicara.
 ```
 
-Spasi dan newline dihitung. Batas dapat diubah dengan `--max-chars 1200`. Penghitung tidak mengukur durasi rekaman atau membuktikan logika cerita.
+**Lanjut setelah VO diedit**
 
-Ringkasan cerita adalah snapshot 2 Desember 2026. Tidak ada percakapan mentah, token, email akun, username viewer, file media pribadi, atau data analitik channel di paket ini. Jangan menganggap daftar bahan sebagai bukti video sudah diunggah.
+```text
+Ini VO yang sudah kuedit. Pertahankan persis. Buat timeline 9:16 dan kebutuhan produksi dalam bagian terpisah. Gerakan harus normal; waktunya boleh sementara sampai rekaman VO tersedia.
+```
 
-## Validasi
+**Minta judul saja**
 
-Struktur skill diperiksa dengan validator skill Codex. Penghitung diuji pada batas 1.499/1.500 karakter, Unicode dan newline, serta batas yang diganti pengguna. Dua skenario penggunaan juga diperiksa secara independen: VO kutukan dengan romance, serta timeline/kebutuhan untuk pengawal raja iblis.
+```text
+Buat 3 judul untuk cerita yang baru kita setujui. Tonjolkan premis atau akibatnya tanpa menjanjikan kejadian yang tidak ada di cerita.
+```
 
-Lihat [VALIDATION.md](VALIDATION.md) untuk ruang lingkup dan batas pemeriksaan. Hasil ini bukan jaminan kualitas semua cerita atau verifikasi animasi Studio.
+**Minta tambahan untuk animator**
+
+```text
+Ini prompt animator yang sudah kupakai. Jangan ubah bagian awalnya. Tambahkan arahan kamera vertikal, tempo gerakan, dan VFX di bagian akhir. Aku merekam animasi secara manual di Roblox Studio. Pisahkan prompt tambahan dari kebutuhan produksi.
+```
+
+## Isi paket
+
+| File | Kegunaan |
+|---|---|
+| [SKILL.md](skills/storyblox/SKILL.md) | Panduan utama dan pemilihan keluaran sesuai permintaan. |
+| [Panduan gaya](skills/storyblox/references/style-guide.md) | Gaya VO, timeline, kebutuhan, dan judul. |
+| [Logika cerita](skills/storyblox/references/story-logic.md) | Aturan sihir, sebab-akibat, informasi tokoh, dan kontinuitas. |
+| [Catatan cerita](skills/storyblox/references/story-ledger.md) | Ringkasan cerita yang pernah dibahas dan ide yang belum dikembangkan. |
+| [Serah terima animator](skills/storyblox/references/studio-handoff.md) | Arahan Studio, perekaman manual, serta penyesuaian VO. |
+| [Penghitung VO](skills/storyblox/scripts/check_vo.py) | Mengecek panjang naskah tanpa menebak durasi audio. |
+
+<details>
+<summary><strong>Opsional: cek jumlah karakter VO</strong></summary>
+
+Simpan hanya teks ucapan sebagai `vo.txt`, lalu jalankan dari folder repo:
+
+```text
+python skills/storyblox/scripts/check_vo.py vo.txt
+```
+
+Untuk batas yang berbeda:
+
+```text
+python skills/storyblox/scripts/check_vo.py vo.txt --max-chars 1200
+```
+
+Spasi dan baris baru ikut dihitung. Penghitung memeriksa panjang teks, bukan kualitas cerita atau durasi rekaman.
+
+</details>
+
+## Catatan penggunaan
+
+Storyblox membantu menyiapkan bahan penulisan. Akses Studio, plugin, audio, dan akun tetap bergantung pada alat serta izin yang tersedia di aplikasi AI yang kamu gunakan.
+
+Catatan cerita adalah snapshot **2 Desember 2026**, bukan bukti semua video sudah diunggah. Proyek dan edit terbarumu selalu menjadi acuan. Paket ini tidak memuat percakapan mentah, kredensial, email akun, daftar username viewer, atau media pribadi.
+
+Struktur skill, penghitung karakter, dan dua contoh penggunaan sudah diperiksa. Ruang lingkup pemeriksaannya ada di [VALIDATION.md](VALIDATION.md).

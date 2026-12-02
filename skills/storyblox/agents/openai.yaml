@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyblox"
+  short_description: "VO, timeline, judul, dan produksi Roblox Shorts"
+  default_prompt: "Gunakan $storyblox untuk membuat ide, VO, timeline, judul, atau kebutuhan produksi Roblox Shorts sesuai gaya Storyblox."
