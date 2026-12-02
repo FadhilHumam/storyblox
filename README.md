@@ -1,81 +1,89 @@
 <div align="center">
 
-# Storyblox
+<img src="assets/hero.svg" alt="Storyblox — from story idea to Roblox Shorts" width="100%"/>
 
-**Dari ide cerita sampai bahan animasi Roblox Shorts.**
+<p>
+  <img src="https://img.shields.io/badge/Skill-SKILL.md-7c5cff?style=for-the-badge" alt="SKILL.md"/>
+  <img src="https://img.shields.io/badge/Stories-Indonesian-ff6b9a?style=for-the-badge" alt="Indonesian stories"/>
+  <img src="https://img.shields.io/badge/Format-9%3A16%20Shorts-1fb6a6?style=for-the-badge&logo=youtubeshorts&logoColor=white" alt="9:16"/>
+  <img src="https://img.shields.io/badge/Works%20with-Codex%20·%20Claude-f4a52b?style=for-the-badge" alt="Codex and Claude"/>
+</p>
 
-Ide → Voice-over → Timeline 9:16 → Kebutuhan produksi → Judul
+**An AI skill that writes Roblox Shorts stories — and hands them off ready to animate.**
+<br/>Idea → voice-over → 9:16 timeline → production needs → titles → copy-paste animation prompt.
 
-Fantasi · Isekai · Romcom · Misteri supernatural
-
-[Mulai pakai](#mulai-pakai) · [Pasang skill](#pasang-skill) · [Contoh prompt](#contoh-prompt) · [Isi paket](#isi-paket)
+[Quick start](#-quick-start) · [Install](#-install) · [Example prompts](#-example-prompts) · [Animation prompts](#-animation-prompts) · [What's inside](#%EF%B8%8F-whats-inside)
 
 </div>
 
 ---
 
-Storyblox adalah skill untuk membantu AI menulis cerita animasi Roblox Shorts berbahasa Indonesia. Gayanya santai, pembukanya langsung menarik, dan alurnya diperiksa supaya sebab-akibat serta twist-nya masuk akal.
+Storyblox helps an AI write short animated Roblox stories in **Indonesian**: a casual first-person narrator, a hook in the first seconds, and a plot whose cause, effect and twist are checked to make sense.
 
-Kamu bisa memilih ide, mengecek VO terlebih dahulu, mengeditnya, lalu meminta bahan animasinya. **Tidak perlu langsung membuat semuanya sekaligus.**
+You choose the pace. Pick an idea, check the VO, edit it, and only then ask for the animation material. **Nothing has to be made all at once.**
 
-## Apa yang bisa dibuat?
+## 🔄 How it flows
 
-| Kamu butuh… | Storyblox menyiapkan… |
+<img src="assets/workflow.svg" alt="Ideas → VO → you edit → timeline & needs → titles → animate" width="100%"/>
+
+| You need… | Storyblox gives you… |
 |---|---|
-| Ide cerita | Daftar bernomor dengan premis, konflik, dan arah cerita. |
-| Voice-over / VO | Naskah siap dibacakan: satu narator, bahasa natural, dialog pendek. |
-| Timeline | Urutan visual, acting, kamera vertikal, dan cue VO dalam tabel. |
-| Kebutuhan produksi | Karakter, lokasi, properti, wajah, VFX, SFX, dan kontinuitas. |
-| Judul YouTube | Tiga pilihan judul yang sesuai isi cerita. |
-| Arahan animator | Prompt tambahan terpisah sesuai cara produksi yang kamu gunakan. |
+| 💡 Ideas | A numbered list with premise, conflict and direction. |
+| 🎙️ Voice-over (VO) | A ready-to-read script: one narrator, natural language, short dialogue. |
+| 🎞️ Timeline | Visual order, acting, vertical camera and VO cues in a table. |
+| 📦 Production needs | Characters, locations, props, faces, VFX, SFX and continuity. |
+| 🏷️ YouTube titles | Three titles that match the story. |
+| 🎬 Animator brief | A separate prompt for the way you produce the video. |
 
-## Mulai pakai
+## 🚀 Quick start
 
-Setelah skill terpasang, buka chat baru dan tulis:
+After installing the skill, open a new chat and write:
 
 ```text
-Gunakan $storyblox. Berikan 5 ide fantasi romance dengan kemampuan unik dan plot twist yang masuk akal.
+Use $storyblox. Give me 5 fantasy romance ideas with a unique ability and a plot twist that makes sense.
 ```
 
-Lanjutkan sesuai tahap yang kamu mau:
+Then go one step at a time:
 
-1. **Pilih ide:** “No 2, buat VO dulu.”
-2. **Periksa naskah:** “Kurangi dialognya, tambah romance sedikit.”
-3. **Siapkan animasi:** “VO ini sudah kuedit. Buat timeline dan kebutuhan.”
-4. **Siapkan upload:** “Buatkan 3 judul.”
+1. **Pick an idea:** "No 2, VO first."
+2. **Review the script:** "Less dialogue, a bit more romance."
+3. **Prepare the animation:** "I edited this VO. Make the timeline and production needs."
+4. **Prepare the upload:** "Give me 3 titles."
 
-Saat kamu meminta **VO dulu**, Storyblox hanya memberikan VO. Saat kamu meminta **buat lainya** setelah menyetujui VO, yang disiapkan adalah timeline dan kebutuhan produksi.
+Ask for **VO first** and you get only the VO. Say **"make the rest"** (*"buat lainya"*) after approving the VO and you get the timeline and production needs.
 
-## Gaya penulisannya
+> Prompts can be in English or Indonesian; the stories themselves are written in Indonesian.
 
-- **Langsung ke kejadian.** Target pembuka sekitar tiga detik, tanpa pengantar panjang.
-- **Satu narator memakai “gw”.** Percakapan pendek tanpa label pembicara di naskah siap baca.
-- **Ringkas.** Target awal 1.000–1.499 karakter termasuk spasi; bisa kamu ubah.
-- **Romance lewat tindakan.** Perhatian kecil, kebiasaan, pilihan tokoh, dan respons yang terasa berkembang.
-- **Twist punya petunjuk.** Aturan sihir dan sebab-akibat harus mendukung pengungkapan.
-- **Editmu jadi acuan.** VO yang sudah kamu edit serta pilihan karakter dipertahankan saat membuat bahan berikutnya.
-- **Gerakan normal.** Timeline memberi ruang untuk aksi dan reaksi, bukan memaksa karakter melesat mengikuti VO.
+## ✍️ Writing style
 
-Tema dan gaya tetap mengikuti permintaanmu. Kamu bisa meminta romance ringan, misteri, cerita dominan narasi, atau karakter posesif tanpa menjadikannya aturan untuk semua cerita.
+- ⚡ **Straight into the action.** A hook in about three seconds, no long intro.
+- 🗣️ **One narrator using "gw".** Short lines of dialogue, no speaker labels in the read-ready script.
+- ✂️ **Tight.** Default target 1,000–1,499 characters including spaces; you can change it.
+- 💞 **Romance through actions.** Small attention, habits, choices and responses that grow.
+- 🧩 **The twist has clues.** Magic rules and cause and effect must support the reveal.
+- 📝 **Your edits are the reference.** Your edited VO and cast choices are kept for every next step.
+- 🏃 **Normal motion.** The timeline leaves room for action and reaction instead of forcing characters to dash to keep up with the VO.
 
-## Pasang skill
+Theme and tone always follow your request: light romance, mystery, narration-heavy stories, or a possessive character — without turning any of them into a rule for every story.
+
+## 📦 Install
 
 ### Codex
 
-1. Klik **Code → Download ZIP** pada repo ini, lalu ekstrak.
-2. Salin folder **`skills/storyblox`** ke folder skill Codex:
+1. Click **Code → Download ZIP** on this repo and extract it.
+2. Copy the **`skills/storyblox`** folder into Codex's skills folder:
 
    ```text
    ~/.codex/skills/storyblox
    ```
 
-   Di Windows, lokasi defaultnya:
+   Default location on Windows:
 
    ```text
-   C:\Users\<nama-user>\.codex\skills\storyblox
+   C:\Users\<user-name>\.codex\skills\storyblox
    ```
 
-3. Pastikan susunannya seperti ini, tanpa folder ganda:
+3. Make sure the structure looks like this, without a doubled folder:
 
    ```text
    skills/
@@ -86,80 +94,100 @@ Tema dan gaya tetap mengikuti permintaanmu. Kamu bisa meminta romance ringan, mi
        scripts/
    ```
 
-4. Mulai chat baru, lalu panggil **`$storyblox`**.
+4. Start a new chat and call **`$storyblox`**.
 
-Jika Codex memakai lokasi konfigurasi khusus, gunakan folder skill di konfigurasi tersebut.
+If Codex uses a custom config location, use the skills folder from that config.
 
-### AI lain
+### Claude Code
 
-Jika aplikasinya mendukung `SKILL.md`, salin folder `skills/storyblox` ke lokasi skill yang didokumentasikan aplikasi itu.
+Copy `skills/storyblox` to `~/.claude/skills/storyblox` (or `<project>/.claude/skills/storyblox`). Claude picks it up when your request matches; you can also say "use the storyblox skill".
 
-Kalau tidak memiliki fitur skill, berikan folder ini sebagai konteks dan gunakan instruksi:
+### Other AI tools
 
-```text
-Baca SKILL.md beserta referensi yang relevan di folder Storyblox. Gunakan panduannya untuk membantu menulis cerita Roblox Shorts. Ikuti permintaan dan edit terbaruku.
-```
+If the app supports `SKILL.md`, copy `skills/storyblox` to the skills location documented by that app.
 
-## Contoh prompt
-
-**Minta VO terlebih dahulu**
+If it has no skill feature, give it this folder as context and say:
 
 ```text
-Gunakan $storyblox. Buat VO tentang cewek yang bisa melihat sumber kutukan, tetapi kutukan MC ternyata berasal dari sihirnya sendiri. Tambahkan romance sedikit. Maksimal 1.499 karakter, dominan narasi, jangan pakai label pembicara.
+Read SKILL.md and the relevant references in the Storyblox folder. Use the guide to help me write Roblox Shorts stories. Follow my latest request and edits.
 ```
 
-**Lanjut setelah VO diedit**
+## 💬 Example prompts
+
+**VO first**
 
 ```text
-Ini VO yang sudah kuedit. Pertahankan persis. Buat timeline 9:16 dan kebutuhan produksi dalam bagian terpisah. Gerakan harus normal; waktunya boleh sementara sampai rekaman VO tersedia.
+Use $storyblox. Write a VO about a girl who can see where a curse comes from, but the MC's curse turns out to come from her own magic. Add a little romance. Max 1,499 characters, mostly narration, no speaker labels.
 ```
 
-**Minta judul saja**
+**Continue after editing the VO**
 
 ```text
-Buat 3 judul untuk cerita yang baru kita setujui. Tonjolkan premis atau akibatnya tanpa menjanjikan kejadian yang tidak ada di cerita.
+This is the VO I edited. Keep it exactly. Make a 9:16 timeline and production needs as separate sections. Movement must be normal; timing can be provisional until the VO recording exists.
 ```
 
-**Minta tambahan untuk animator**
+**Titles only**
 
 ```text
-Ini prompt animator yang sudah kupakai. Jangan ubah bagian awalnya. Tambahkan arahan kamera vertikal, tempo gerakan, dan VFX di bagian akhir. Aku merekam animasi secara manual di Roblox Studio. Pisahkan prompt tambahan dari kebutuhan produksi.
+Give me 3 titles for the story we just approved. Highlight the premise or its consequence without promising anything that isn't in the story.
 ```
 
-## Isi paket
+**Extra brief for the animator**
 
-| File | Kegunaan |
+```text
+This is the animator prompt I already use. Don't change the first part. Add directions for vertical camera, movement tempo and VFX at the end. I record the animation manually in Roblox Studio. Keep the extra prompt separate from the production needs.
+```
+
+## 🎬 Animation prompts
+
+When the story is approved, paste one of these into your animation agent together with the **timeline**, **production needs**, **VO script** and your recorded `vo.mp3`:
+
+| | Path | Prompt | Result |
+|---|---|---|---|
+| 🧱 | **Roblox Studio** (Shorts Cutscene plugin) | [`prompts/studio-prompt.md`](prompts/studio-prompt.md) | A cutscene in Studio you record with OBS, plus `RECORD.md` and `VO_EDIT_MAP.md` |
+| 💻 | **From code** (Remotion render) | [`prompts/code-prompt.md`](prompts/code-prompt.md) | `out/<slug>.mp4` at 60 fps with per-frame QA |
+
+The original Indonesian versions are in [`prompts/id/`](prompts/id). The plugin, the animation skills and a full tutorial for both paths live in **[roblox-shorts-cutscene](https://github.com/FadhilHumam/roblox-shorts-cutscene)**.
+
+## 🗂️ What's inside
+
+| File | Purpose |
 |---|---|
-| [SKILL.md](skills/storyblox/SKILL.md) | Panduan utama dan pemilihan keluaran sesuai permintaan. |
-| [Panduan gaya](skills/storyblox/references/style-guide.md) | Gaya VO, timeline, kebutuhan, dan judul. |
-| [Logika cerita](skills/storyblox/references/story-logic.md) | Aturan sihir, sebab-akibat, informasi tokoh, dan kontinuitas. |
-| [Catatan cerita](skills/storyblox/references/story-ledger.md) | Ringkasan cerita yang pernah dibahas dan ide yang belum dikembangkan. |
-| [Serah terima animator](skills/storyblox/references/studio-handoff.md) | Arahan Studio, perekaman manual, serta penyesuaian VO. |
-| [Penghitung VO](skills/storyblox/scripts/check_vo.py) | Mengecek panjang naskah tanpa menebak durasi audio. |
+| [SKILL.md](skills/storyblox/SKILL.md) | Main guide and how to pick the output for each request. |
+| [Style guide](skills/storyblox/references/style-guide.md) | VO, timeline, needs and title style. |
+| [Story logic](skills/storyblox/references/story-logic.md) | Magic rules, cause and effect, what characters know, continuity. |
+| [Story ledger](skills/storyblox/references/story-ledger.md) | Summary of stories discussed before and ideas not yet developed. |
+| [Animator handoff](skills/storyblox/references/studio-handoff.md) | Studio directions, manual recording and VO adjustments. |
+| [VO counter](skills/storyblox/scripts/check_vo.py) | Checks script length without guessing audio duration. |
+| [prompts/](prompts) | Copy-paste animation prompts (Studio and code). |
 
 <details>
-<summary><strong>Opsional: cek jumlah karakter VO</strong></summary>
+<summary><strong>Optional: count VO characters</strong></summary>
 
-Simpan hanya teks ucapan sebagai `vo.txt`, lalu jalankan dari folder repo:
+Save only the spoken text as `vo.txt`, then run from the repo folder:
 
 ```text
 python skills/storyblox/scripts/check_vo.py vo.txt
 ```
 
-Untuk batas yang berbeda:
+With a different limit:
 
 ```text
 python skills/storyblox/scripts/check_vo.py vo.txt --max-chars 1200
 ```
 
-Spasi dan baris baru ikut dihitung. Penghitung memeriksa panjang teks, bukan kualitas cerita atau durasi rekaman.
+Spaces and line breaks count. The counter checks text length, not story quality or recording duration.
 
 </details>
 
-## Catatan penggunaan
+## 📝 Notes
 
-Storyblox membantu menyiapkan bahan penulisan. Akses Studio, plugin, audio, dan akun tetap bergantung pada alat serta izin yang tersedia di aplikasi AI yang kamu gunakan.
+Storyblox helps prepare writing material. Access to Studio, plugins, audio and accounts still depends on the tools and permissions of the AI app you use.
 
-Catatan cerita adalah snapshot **2 Desember 2026**, bukan bukti semua video sudah diunggah. Proyek dan edit terbarumu selalu menjadi acuan. Paket ini tidak memuat percakapan mentah, kredensial, email akun, daftar username viewer, atau media pribadi.
+The story ledger is a snapshot from **2 December 2026**, not proof that every video was uploaded. Your project and latest edits are always the reference. This package contains no raw chats, credentials, account email, viewer usernames or private media.
 
-Struktur skill, penghitung karakter, dan dua contoh penggunaan sudah diperiksa. Ruang lingkup pemeriksaannya ada di [VALIDATION.md](VALIDATION.md).
+The skill structure, the character counter and two usage samples were checked; the scope is in [VALIDATION.md](VALIDATION.md).
+
+<div align="center">
+<sub>Made by <a href="https://github.com/FadhilHumam">Fadhil Humam</a> · stories first, frames second. 🎬</sub>
+</div>

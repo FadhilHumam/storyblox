@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Workflow: ideas, VO, edit, timeline and needs, titles, animate">
+  <style>
+    .h{font:700 18px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#fff}
+    .p{font:500 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#cfcbf5}
+    .q{font:600 12.5px Consolas,'Courier New',monospace;fill:#ffd166}
+    .n{font:800 13px 'Segoe UI',Inter,sans-serif;fill:#0e1424}
+    .pop{opacity:0;animation:pop .6s cubic-bezier(.2,.9,.3,1.3) forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .flow{stroke-dasharray:6 8;animation:dash 1s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-14}}
+    .dot{animation:run 6s linear infinite}
+    @keyframes run{from{transform:translateX(0)}to{transform:translateX(980px)}}
+    .act{animation:act 6s steps(1) infinite;opacity:0}
+    @keyframes act{0%{opacity:1}20%{opacity:0}}
+  </style>
+  <rect width="1200" height="250" rx="22" fill="#11132a"/>
+  <line x1="110" y1="125" x2="1090" y2="125" stroke="#4a4590" stroke-width="3" class="flow"/>
+  <g class="dot"><circle cx="110" cy="125" r="8" fill="#ffd166"/><circle cx="110" cy="125" r="17" fill="#ffd166" opacity=".22"/></g>
+
+  <g class="pop" style="animation-delay:.1s">
+    <rect x="20" y="40" width="180" height="170" rx="18" fill="#1f2a3c" stroke="#6fe3d4" stroke-width="2"/>
+    <rect class="act" x="20" y="40" width="180" height="170" rx="18" fill="none" stroke="#fff" stroke-width="3" style="animation-delay:0s"/>
+    <circle cx="48" cy="68" r="14" fill="#6fe3d4"/><text x="48" y="73" text-anchor="middle" class="n">1</text>
+    <text x="72" y="74" class="h">Ideas</text>
+    <text x="38" y="108" class="p">Numbered premises</text><text x="38" y="128" class="p">with a twist.</text>
+    <text x="38" y="180" class="q">"5 fantasy ideas"</text>
+  </g>
+  <g class="pop" style="animation-delay:.35s">
+    <rect x="220" y="40" width="180" height="170" rx="18" fill="#2c2a1c" stroke="#ffd166" stroke-width="2"/>
+    <rect class="act" x="220" y="40" width="180" height="170" rx="18" fill="none" stroke="#fff" stroke-width="3" style="animation-delay:-4.8s"/>
+    <circle cx="248" cy="68" r="14" fill="#ffd166"/><text x="248" y="73" text-anchor="middle" class="n">2</text>
+    <text x="272" y="74" class="h">VO only</text>
+    <text x="238" y="108" class="p">One narrator, "gw",</text><text x="238" y="128" class="p">1,000–1,499 chars.</text>
+    <text x="238" y="180" class="q">"No 2, VO dulu"</text>
+  </g>
+  <g class="pop" style="animation-delay:.6s">
+    <rect x="420" y="40" width="180" height="170" rx="18" fill="#2c1c2a" stroke="#ff9ec0" stroke-width="2"/>
+    <rect class="act" x="420" y="40" width="180" height="170" rx="18" fill="none" stroke="#fff" stroke-width="3" style="animation-delay:-3.6s"/>
+    <circle cx="448" cy="68" r="14" fill="#ff9ec0"/><text x="448" y="73" text-anchor="middle" class="n">3</text>
+    <text x="472" y="74" class="h">You edit</text>
+    <text x="438" y="108" class="p">Your wording is</text><text x="438" y="128" class="p">kept word for word.</text>
+    <text x="438" y="180" class="q">"less dialogue"</text>
+  </g>
+  <g class="pop" style="animation-delay:.85s">
+    <rect x="620" y="40" width="180" height="170" rx="18" fill="#241f3c" stroke="#b9a8ff" stroke-width="2"/>
+    <rect class="act" x="620" y="40" width="180" height="170" rx="18" fill="none" stroke="#fff" stroke-width="3" style="animation-delay:-2.4s"/>
+    <circle cx="648" cy="68" r="14" fill="#b9a8ff"/><text x="648" y="73" text-anchor="middle" class="n">4</text>
+    <text x="672" y="74" class="h">Timeline</text>
+    <text x="638" y="108" class="p">9:16 shots + needs:</text><text x="638" y="128" class="p">cast, props, SFX.</text>
+    <text x="638" y="180" class="q">"buat lainya"</text>
+  </g>
+  <g class="pop" style="animation-delay:1.1s">
+    <rect x="820" y="40" width="160" height="170" rx="18" fill="#2c2418" stroke="#f4a52b" stroke-width="2"/>
+    <rect class="act" x="820" y="40" width="160" height="170" rx="18" fill="none" stroke="#fff" stroke-width="3" style="animation-delay:-1.2s"/>
+    <circle cx="848" cy="68" r="14" fill="#f4a52b"/><text x="848" y="73" text-anchor="middle" class="n">5</text>
+    <text x="872" y="74" class="h">Titles</text>
+    <text x="838" y="108" class="p">Exactly three,</text><text x="838" y="128" class="p">true to the story.</text>
+    <text x="838" y="180" class="q">"3 judul"</text>
+  </g>
+  <g class="pop" style="animation-delay:1.35s">
+    <rect x="1000" y="40" width="180" height="170" rx="18" fill="#3a1630" stroke="#ff3b5c" stroke-width="2"/>
+    <circle cx="1028" cy="68" r="14" fill="#ff3b5c"/><text x="1028" y="73" text-anchor="middle" class="n">▶</text>
+    <text x="1052" y="74" class="h">Animate</text>
+    <text x="1018" y="108" class="p">Paste a prompt:</text><text x="1018" y="128" class="p">Studio or code.</text>
+    <text x="1018" y="180" class="q">prompts/*.md</text>
+  </g>
+</svg>

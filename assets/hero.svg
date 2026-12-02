@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Storyblox — from story idea to Roblox Shorts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1424"/><stop offset=".6" stop-color="#1b1642"/><stop offset="1" stop-color="#3a1640"/>
+    </linearGradient>
+    <linearGradient id="tt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe3d4"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#ff6b9a"/>
+    </linearGradient>
+    <clipPath id="type1"><rect x="0" y="0" width="0" height="30"><animate attributeName="width" values="0;330;330;0" keyTimes="0;.35;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type2"><rect x="0" y="0" width="0" height="30"><animate attributeName="width" values="0;0;330;330;0" keyTimes="0;.3;.6;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type3"><rect x="0" y="0" width="0" height="30"><animate attributeName="width" values="0;0;330;330;0" keyTimes="0;.55;.85;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>
+    .t{font:800 72px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;letter-spacing:-2px}
+    .s{font:500 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#d7d4ff}
+    .chip{font:700 14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0e1424}
+    .line{font:500 15px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#2b2440}
+    .fade{opacity:0;animation:in .9s ease-out forwards}
+    .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}.d4{animation-delay:1.3s}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .float{animation:fl 4s ease-in-out infinite}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .spark{animation:sp 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes sp{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+    .caret{animation:bl 1s steps(2) infinite}
+    @keyframes bl{50%{opacity:0}}
+  </style>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g fill="#ffd166">
+    <path class="spark" d="M1110 60 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z"/>
+    <path class="spark" style="animation-delay:.8s" d="M640 330 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/>
+    <path class="spark" style="animation-delay:1.6s" d="M80 360 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/>
+  </g>
+
+  <g class="fade d1"><text x="60" y="160" class="t" fill="url(#tt)">Storyblox</text></g>
+  <g class="fade d2"><text x="62" y="208" class="s">From a story idea to everything a Roblox Short needs.</text></g>
+  <g transform="translate(62,240)"><g class="fade d3">
+    <rect width="76" height="34" rx="17" fill="#6fe3d4"/><text x="38" y="22" text-anchor="middle" class="chip">Ideas</text>
+    <rect x="86" width="60" height="34" rx="17" fill="#ffd166"/><text x="116" y="22" text-anchor="middle" class="chip">VO</text>
+    <rect x="156" width="96" height="34" rx="17" fill="#ff9ec0"/><text x="204" y="22" text-anchor="middle" class="chip">Timeline</text>
+    <rect x="262" width="160" height="34" rx="17" fill="#b9a8ff"/><text x="342" y="22" text-anchor="middle" class="chip">Production needs</text>
+    <rect x="432" width="70" height="34" rx="17" fill="#f4a52b"/><text x="467" y="22" text-anchor="middle" class="chip">Titles</text>
+  </g></g>
+  <g class="fade d4"><text x="62" y="320" class="s" style="font-size:17px;fill:#a9a4e0">Fantasy · Isekai · Romcom · Supernatural mystery — written in Indonesian</text></g>
+
+  <!-- floating script page -->
+  <g class="float">
+    <g transform="translate(760,60) rotate(-3)">
+      <rect width="380" height="300" rx="18" fill="#fffaf0"/>
+      <rect width="380" height="44" rx="18" fill="#ffd166"/><rect y="26" width="380" height="18" fill="#ffd166"/>
+      <text x="20" y="29" style="font:800 16px 'Segoe UI',Inter,sans-serif;fill:#2b2440">VO · draft 1</text>
+      <text x="300" y="29" style="font:700 13px 'Segoe UI',Inter,sans-serif;fill:#2b2440">1,312 chars</text>
+      <g transform="translate(20,70)">
+        <g clip-path="url(#type1)"><text y="20" class="line">Hari ini gw cabut pedang legenda…</text></g>
+      </g>
+      <g transform="translate(20,110)">
+        <g clip-path="url(#type2)"><text y="20" class="line">…cuma buat iseng. Ternyata kebuka.</text></g>
+      </g>
+      <g transform="translate(20,150)">
+        <g clip-path="url(#type3)"><text y="20" class="line">“Selamat, kamu penerusnya.”</text></g>
+      </g>
+      <rect class="caret" x="20" y="196" width="2" height="20" fill="#ff6b9a"/>
+      <rect x="20" y="236" width="150" height="34" rx="10" fill="#2b2440"/>
+      <text x="95" y="258" text-anchor="middle" style="font:700 13px 'Segoe UI',Inter,sans-serif;fill:#fff">✓ hook in 3 s</text>
+      <rect x="180" y="236" width="180" height="34" rx="10" fill="#6fe3d4"/>
+      <text x="270" y="258" text-anchor="middle" style="font:700 13px 'Segoe UI',Inter,sans-serif;fill:#0e1424">✓ twist has clues</text>
+    </g>
+  </g>
+</svg>
